@@ -1,0 +1,48 @@
+{"id": 1, "text": "Battery easily lasts two full days even with heavy use. Never had a phone this good on power.", "sentiment": "positive", "topic": "battery"}
+{"id": 2, "text": "The battery drains from 100% to 20% in half a day doing nothing. Really disappointing.", "sentiment": "negative", "topic": "battery"}
+{"id": 3, "text": "Battery life is about what you'd expect, roughly one day. Nothing special either way.", "sentiment": "neutral", "topic": "battery"}
+{"id": 4, "text": "Charges to full in 30 minutes and holds it all day. Love it!", "sentiment": "positive", "topic": "battery"}
+{"id": 5, "text": "After two weeks the battery started swelling. Dangerous and unacceptable.", "sentiment": "negative", "topic": "battery"}
+{"id": 6, "text": "The battery is rated 5000 mAh and lasts around a day and a half in my usage.", "sentiment": "neutral", "topic": "battery"}
+{"id": 7, "text": "Package arrived a day early and perfectly wrapped. Great delivery service.", "sentiment": "positive", "topic": "delivery"}
+{"id": 8, "text": "Delivery took three weeks and the box was crushed when it finally showed up.", "sentiment": "negative", "topic": "delivery"}
+{"id": 9, "text": "Shipping took five business days, which matches what the site said.", "sentiment": "neutral", "topic": "delivery"}
+{"id": 10, "text": "Super fast shipping, ordered Monday night and had it Tuesday morning!", "sentiment": "positive", "topic": "delivery"}
+{"id": 11, "text": "The courier left my parcel in the rain and it was soaked. Terrible.", "sentiment": "negative", "topic": "delivery"}
+{"id": 12, "text": "The order was shipped with a standard carrier and tracking was provided.", "sentiment": "neutral", "topic": "delivery"}
+{"id": 13, "text": "For this price it is an absolute steal. Better than devices costing twice as much.", "sentiment": "positive", "topic": "price"}
+{"id": 14, "text": "Way overpriced for what you get. You are paying for the logo, nothing else.", "sentiment": "negative", "topic": "price"}
+{"id": 15, "text": "The price is similar to other products in this category.", "sentiment": "neutral", "topic": "price"}
+{"id": 16, "text": "Got it on sale for 40% off, fantastic value for money.", "sentiment": "positive", "topic": "price"}
+{"id": 17, "text": "They raised the price by 30 dollars a week after I bought it and refused to match. Feels like a rip-off.", "sentiment": "negative", "topic": "price"}
+{"id": 18, "text": "It costs 199 euros, which is the standard retail price.", "sentiment": "neutral", "topic": "price"}
+{"id": 19, "text": "Build quality is outstanding. Solid aluminium body, feels premium in the hand.", "sentiment": "positive", "topic": "quality"}
+{"id": 20, "text": "The hinge snapped after one month. Cheap plastic that feels like a toy.", "sentiment": "negative", "topic": "quality"}
+{"id": 21, "text": "The material is plastic with a matte finish. It weighs about 300 grams.", "sentiment": "neutral", "topic": "quality"}
+{"id": 22, "text": "Dropped it twice on concrete and not a single scratch. Built like a tank.", "sentiment": "positive", "topic": "quality"}
+{"id": 23, "text": "Screen developed dead pixels within the first week. Poor quality control.", "sentiment": "negative", "topic": "quality"}
+{"id": 24, "text": "It comes in black and silver, and the stitching on the case is standard.", "sentiment": "neutral", "topic": "quality"}
+{"id": 25, "text": "Support replied within ten minutes and solved my issue right away. Amazing team.", "sentiment": "positive", "topic": "customer_service"}
+{"id": 26, "text": "I called support five times and every agent hung up on me. Worst service ever.", "sentiment": "negative", "topic": "customer_service"}
+{"id": 27, "text": "I contacted customer service by email and received a reply two days later.", "sentiment": "neutral", "topic": "customer_service"}
+{"id": 28, "text": "The support agent stayed on the line for an hour to help me. Truly above and beyond.", "sentiment": "positive", "topic": "customer_service"}
+{"id": 29, "text": "My refund request has been ignored for a month. Customer service is a joke.", "sentiment": "negative", "topic": "customer_service"}
+{"id": 30, "text": "The help center has a chat option that is available during business hours.", "sentiment": "neutral", "topic": "customer_service"}
+{"id": 31, "text": "Setup took two minutes and the app is incredibly intuitive. My grandmother uses it daily.", "sentiment": "positive", "topic": "usability"}
+{"id": 32, "text": "The menus are a confusing mess and the manual explains nothing. Very frustrating to use.", "sentiment": "negative", "topic": "usability"}
+{"id": 33, "text": "There are three buttons on the side and a companion app for settings.", "sentiment": "neutral", "topic": "usability"}
+{"id": 34, "text": "Everything just works out of the box. Smooth, simple, and well designed controls.", "sentiment": "positive", "topic": "usability"}
+{"id": 35, "text": "Every update moves the settings somewhere new. I can never find anything.", "sentiment": "negative", "topic": "usability"}
+{"id": 36, "text": "Pairing is done through Bluetooth from the settings page of the app.", "sentiment": "neutral", "topic": "usability"}
+{"id": 37, "text": "The battery holds up remarkably well on long flights, I watched four movies and still had 40% left.", "sentiment": "positive", "topic": "battery"}
+{"id": 38, "text": "It won't hold a charge anymore after the latest firmware update. Battery is basically dead.", "sentiment": "negative", "topic": "battery"}
+{"id": 39, "text": "Tracking updates were clear and the parcel came exactly on the promised date. Very happy.", "sentiment": "positive", "topic": "delivery"}
+{"id": 40, "text": "They sent it to the wrong address and then blamed me. Never ordering from here again.", "sentiment": "negative", "topic": "delivery"}
+{"id": 41, "text": "Honestly the cheapest decent option on the market, and it outperforms the expensive ones.", "sentiment": "positive", "topic": "price"}
+{"id": 42, "text": "Hidden subscription fees doubled the real cost. Not worth the money at all.", "sentiment": "negative", "topic": "price"}
+{"id": 43, "text": "Feels sturdy and well made, the buttons have a satisfying click.", "sentiment": "positive", "topic": "quality"}
+{"id": 44, "text": "Paint started peeling off after a few days. Really cheap materials.", "sentiment": "negative", "topic": "quality"}
+{"id": 45, "text": "The replacement arrived within two days thanks to a very friendly support rep.", "sentiment": "positive", "topic": "customer_service"}
+{"id": 46, "text": "Support kept sending copy-paste answers that had nothing to do with my problem.", "sentiment": "negative", "topic": "customer_service"}
+{"id": 47, "text": "The interface is clean and I figured out every feature without reading the manual.", "sentiment": "positive", "topic": "usability"}
+{"id": 48, "text": "Way too many steps just to change the volume. Whoever designed this never used it.", "sentiment": "negative", "topic": "usability"}

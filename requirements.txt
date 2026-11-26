@@ -1,0 +1,7 @@
+# Runtime: Linux or WSL2, Python 3.10-3.12, NVIDIA GPU with >= 8 GB VRAM
+# Versions below are the ones the demo was tested with.
+vllm==0.33.0          # the serving engine; brings torch 2.14 (CUDA 13), transformers, xgrammar
+openai==3.50.0        # client used by the notebook and benchmarks
+pandas==3.1.1         # tables, accuracy, confusion matrix
+matplotlib==3.11.2    # benchmark charts
+jupyterlab==4.6.6     # the demo notebook (demo/demo.ipynb)

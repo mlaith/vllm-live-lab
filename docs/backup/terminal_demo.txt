@@ -1,0 +1,73 @@
+### Terminal part of the live demo, recorded on an RTX 4070 Laptop GPU (8 GB)
+
+$ curl localhost:8000/v1/models
+{
+    "object": "list",
+    "data": [
+        {
+            "id": "demo-llm",
+            "object": "model",
+            "created": 1795711368,
+            "owned_by": "vllm",
+            "root": "Qwen/Qwen2.5-1.5B-Instruct",
+            "parent": null,
+            "max_model_len": 8192,
+            "permission": [
+
+$ curl localhost:8000/v1/chat/completions -H "Content-Type: application/json" -d '{"model":"demo-llm","messages":[{"role":"user","content":"Say hi in Turkish"}]}'
+{
+    "id": "chatcmpl-a882bbb9324cc6da",
+    "object": "chat.completion",
+    "created": 1795711368,
+    "model": "demo-llm",
+    "choices": [
+        {
+            "index": 0,
+            "message": {
+                "role": "assistant",
+                "content": "Merhaba! (Muharabah)",
+                "refusal": null,
+                "annotations": null,
+                "audio": null,
+
+$ vllm bench serve --model Qwen/Qwen2.5-1.5B-Instruct --served-model-name demo-llm --dataset-name random --random-input-len 64 --random-output-len 128 --num-prompts 8 --max-concurrency 1
+============ Serving Benchmark Result ============
+Successful requests:                     8         
+Failed requests:                         0         
+Maximum request concurrency:             1         
+Benchmark duration (s):                  13.74     
+Total input tokens:                      512       
+Total generated tokens:                  1024      
+Request throughput (req/s):              0.58      
+Output token throughput (tok/s):         74.55     
+Peak output token throughput (tok/s):    78.00     
+Peak concurrent requests:                2.00      
+Total token throughput (tok/s):          111.82    
+---------------Time to First Token----------------
+Mean TTFT (ms):                          72.10     
+Median TTFT (ms):                        41.56     
+P99 TTFT (ms):                           244.93    
+
+$ vllm bench serve --model Qwen/Qwen2.5-1.5B-Instruct --served-model-name demo-llm --dataset-name random --random-input-len 64 --random-output-len 128 --num-prompts 128 --max-concurrency 128
+============ Serving Benchmark Result ============
+Successful requests:                     128       
+Failed requests:                         0         
+Maximum request concurrency:             128       
+Benchmark duration (s):                  3.01      
+Total input tokens:                      8192      
+Total generated tokens:                  16384     
+Request throughput (req/s):              42.49     
+Output token throughput (tok/s):         5438.31   
+Peak output token throughput (tok/s):    6961.00   
+Peak concurrent requests:                128.00    
+Total token throughput (tok/s):          8157.47   
+---------------Time to First Token----------------
+Mean TTFT (ms):                          553.32    
+Median TTFT (ms):                        549.21    
+P99 TTFT (ms):                           586.68    
+
+$ curl -s localhost:8000/metrics | grep -E "^vllm:(kv_cache_usage_perc|num_requests_running|prefix_cache_hits_total|generation_tokens_total)"
+vllm:num_requests_running{engine="0",model_name="demo-llm"} 0.0
+vllm:kv_cache_usage_perc{engine="0",model_name="demo-llm"} 0.0
+vllm:prefix_cache_hits_total{engine="0",model_name="demo-llm"} 39696.0
+vllm:generation_tokens_total{engine="0",model_name="demo-llm"} 69523.0

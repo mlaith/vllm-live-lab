@@ -1,0 +1,30 @@
+[
+  {
+    "label": "HF generate\n(1 at a time)",
+    "engine": "hf_seq",
+    "prompts": 16,
+    "seconds": 89.02499728099997,
+    "tok_per_s": 23.004774642515954
+  },
+  {
+    "label": "HF generate\n(static batch 64)",
+    "engine": "hf_batch",
+    "prompts": 64,
+    "seconds": 10.813905443000067,
+    "tok_per_s": 757.5431506387687
+  },
+  {
+    "label": "vLLM\n(64 prompts)",
+    "engine": "vllm",
+    "prompts": 64,
+    "seconds": 2.089029058000051,
+    "tok_per_s": 3921.4389903425654
+  },
+  {
+    "label": "vLLM\n(256 prompts)",
+    "engine": "vllm",
+    "prompts": 256,
+    "seconds": 3.8540247819998967,
+    "tok_per_s": 8502.280564733763
+  }
+]
